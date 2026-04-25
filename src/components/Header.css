@@ -1,0 +1,124 @@
+.header{
+position:fixed;
+top:0;
+left:0;
+width:85%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 10%;
+z-index:1000;
+background:#0b1220; /* SOLID DARK */
+border-bottom:1px solid #1e293b;
+transition:0.3s;
+}
+
+/* HIDE ON SCROLL */
+.header.hide{
+transform:translateY(-100%);
+}
+
+/* LOGO */
+.logo{
+font-size:24px;
+font-weight:800;
+color:white;
+letter-spacing:1px;
+}
+
+.logo span{
+color:#38bdf8;
+}
+
+/* NAV */
+.nav{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+.nav li a{
+color:#cbd5e1;
+font-weight:500;
+cursor:pointer;
+transition:0.3s;
+position:relative;
+}
+
+/* ACTIVE LINK */
+.active{
+color:#38bdf8;
+}
+
+.active::after{
+content:"";
+position:absolute;
+bottom:-6px;
+left:0;
+width:100%;
+height:2px;
+background:#38bdf8;
+}
+
+/* HOVER */
+.nav li a:hover{
+color:#38bdf8;
+transform:translateY(-2px);
+}
+
+/* HAMBURGER */
+.menu{
+display:none;
+flex-direction:column;
+gap:5px;
+cursor:pointer;
+}
+
+.menu span{
+width:26px;
+height:3px;
+background:white;
+border-radius:5px;
+}
+
+/* PROGRESS BAR */
+.progress-bar{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:3px;
+background:#1e293b;
+}
+
+.progress-bar div{
+height:100%;
+background:linear-gradient(90deg,#38bdf8,#0ea5e9);
+width:0%;
+transition:0.2s;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+.menu{
+display:flex;
+}
+
+.nav{
+position:absolute;
+top:65px;
+right:-100%;
+flex-direction:column;
+background:#0b1220;
+width:220px;
+padding:20px;
+border-left:1px solid #1e293b;
+transition:0.3s;
+}
+
+.nav.active{
+right:0;
+}
+
+}

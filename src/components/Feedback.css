@@ -1,0 +1,42 @@
+.feedback{
+padding:100px 10%;
+background:#0f172a;
+color:white;
+text-align:center;
+}
+
+.feedback-title{
+font-size:36px;
+margin-bottom:50px;
+}
+
+.feedback-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.feedback-card{
+background:#1e293b;
+padding:25px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.feedback-card:hover{
+transform:translateY(-10px);
+}
+
+.feedback-message{
+font-style:italic;
+margin-bottom:15px;
+}
+
+.feedback-card h3{
+margin-bottom:5px;
+}
+
+.feedback-card span{
+font-size:14px;
+color:#38bdf8;
+}
