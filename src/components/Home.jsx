@@ -73,7 +73,7 @@ function Home() {
         >
 
           <div className="image-glow">
-            <img src="src/Gemini_Generated_Image_ujslxnujslxnujsl.png" alt="profile"/>
+            <img src="https://github.com/muhammadtaha-890/React-Portfolio-SPA/blob/main/src/Gemini_Generated_Image_ujslxnujslxnujsl.png?raw=true" alt="profile"/>
           </div>
 
         </motion.div>
