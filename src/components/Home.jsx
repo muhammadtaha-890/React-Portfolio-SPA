@@ -73,7 +73,7 @@ function Home() {
         >
 
           <div className="image-glow">
-            <img src="Gemini_Generated_Image_ujslxnujslxnujsl.png" alt="profile"/>
+            <img src="src/Gemini_Generated_Image_ujslxnujslxnujsl.png" alt="profile"/>
           </div>
 
         </motion.div>
